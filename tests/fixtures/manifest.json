@@ -1,0 +1,34 @@
+{
+  "id": "com.linvo.cinemeta",
+  "version": "3.0.14",
+  "name": "Cinemeta",
+  "description": "The official Stremio addon for movies and series",
+  "logo": "https://cinemeta.strem.io/static/cinemeta-logo.png",
+  "background": "https://cinemeta.strem.io/static/cinemeta-bg.jpg",
+  "resources": ["catalog", "meta"],
+  "types": ["movie", "series"],
+  "idPrefixes": ["tt"],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "top",
+      "name": "Top Movies",
+      "extra": [
+        {"name": "genre", "options": ["Action", "Comedy", "Drama"]},
+        {"name": "skip"}
+      ]
+    },
+    {
+      "type": "series",
+      "id": "top",
+      "name": "Top Series",
+      "extra": [
+        {"name": "genre"},
+        {"name": "skip"}
+      ]
+    }
+  ],
+  "behaviorHints": {
+    "configurable": false
+  }
+}

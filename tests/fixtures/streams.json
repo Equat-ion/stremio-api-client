@@ -1,0 +1,31 @@
+{
+  "streams": [
+    {
+      "name": "[4K] Torrentio\nNF WEB-DL",
+      "description": "4K / 7.1 / English / 25GB",
+      "infoHash": "abc123def456abc123def456abc123def456abc12",
+      "fileIdx": 0,
+      "behaviorHints": {
+        "notWebReady": true
+      }
+    },
+    {
+      "name": "Stremio HTTP Stream",
+      "description": "1080p / 5.1 en",
+      "url": "https://example.com/streams/tt0120338.mp4",
+      "behaviorHints": {
+        "notWebReady": false
+      }
+    },
+    {
+      "name": "YouTube Trailer",
+      "description": "Official trailer",
+      "ytId": "kVy9Wyp-nWo"
+    },
+    {
+      "name": "External Link",
+      "description": "Open in external player",
+      "externalUrl": "magnet:?xt=urn:btih:abc123"
+    }
+  ]
+}

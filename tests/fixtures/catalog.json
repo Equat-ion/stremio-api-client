@@ -1,0 +1,29 @@
+{
+  "metas": [
+    {
+      "id": "tt0120338",
+      "type": "movie",
+      "name": "Titanic",
+      "poster": "https://images.metahub.space/poster/medium/tt0120338/img",
+      "posterShape": "poster",
+      "background": "https://images.metahub.space/background/medium/tt0120338/img",
+      "description": "A seventeen-year-old aristocrat falls in love...",
+      "releaseInfo": "1997",
+      "imdbRating": "7.9",
+      "runtime": "3h 14min",
+      "genres": ["Drama", "Romance"]
+    },
+    {
+      "id": "tt0816692",
+      "type": "movie",
+      "name": "Interstellar",
+      "poster": "https://images.metahub.space/poster/medium/tt0816692/img",
+      "posterShape": "poster",
+      "description": "A team of explorers travel through a wormhole in space...",
+      "releaseInfo": "2014",
+      "imdbRating": "8.6",
+      "runtime": "2h 49min",
+      "genres": ["Adventure", "Drama", "Sci-Fi"]
+    }
+  ]
+}

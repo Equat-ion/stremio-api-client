@@ -1,0 +1,24 @@
+{
+  "meta": {
+    "id": "tt0120338",
+    "type": "movie",
+    "name": "Titanic",
+    "poster": "https://images.metahub.space/poster/medium/tt0120338/img",
+    "background": "https://images.metahub.space/background/medium/tt0120338/img",
+    "logo": "https://images.metahub.space/logo/medium/tt0120338/img",
+    "description": "A seventeen-year-old aristocrat falls in love with a kind but poor artist aboard the luxurious, ill-fated R.M.S. Titanic.",
+    "releaseInfo": "1997",
+    "imdbRating": "7.9",
+    "runtime": "3h 14min",
+    "genres": ["Drama", "Romance"],
+    "cast": ["Leonardo DiCaprio", "Kate Winslet", "Billy Zane"],
+    "director": ["James Cameron"],
+    "writer": ["James Cameron"],
+    "awards": "Won 11 Oscars including Best Picture.",
+    "website": "https://www.imdb.com/title/tt0120338/",
+    "trailers": [
+      {"source": "kVy9Wyp-nWo", "type": "Trailer"}
+    ],
+    "behaviorHints": {}
+  }
+}

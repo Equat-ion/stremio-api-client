@@ -1,0 +1,66 @@
+site_name: stremio-addon-client
+site_description: Pure-Python Stremio Addon Protocol client library
+site_author: Episodes Contributors
+repo_url: https://github.com/yourusername/stremio-addon-client
+repo_name: stremio-addon-client
+
+theme:
+  name: material
+  palette:
+    - scheme: default
+      primary: deep purple
+      accent: purple
+      toggle:
+        icon: material/brightness-7
+        name: Switch to dark mode
+    - scheme: slate
+      primary: deep purple
+      accent: purple
+      toggle:
+        icon: material/brightness-4
+        name: Switch to light mode
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - content.code.copy
+
+plugins:
+  - search
+  - mkdocstrings:
+      handlers:
+        python:
+          paths: [src]
+          options:
+            docstring_style: google
+            show_source: true
+            show_root_heading: true
+            show_root_full_path: false
+            show_category_heading: true
+            members_order: source
+            separate_signature: true
+            show_signature_annotations: true
+            line_length: 80
+
+markdown_extensions:
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.superfences
+  - admonition
+  - pymdownx.details
+  - toc:
+      permalink: true
+
+nav:
+  - Home: index.md
+  - Getting Started: getting-started.md
+  - API Reference:
+      - AddonClient: api/client.md
+      - AddonRegistry: api/registry.md
+      - Models:
+          - AddonManifest: api/models/manifest.md
+          - Meta & MetaPreview: api/models/meta.md
+          - Stream: api/models/stream.md
+  - Changelog: changelog.md
