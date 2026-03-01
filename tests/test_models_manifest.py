@@ -4,8 +4,6 @@ from __future__ import annotations
 
 import json
 
-import pytest
-
 from stremio_addon_client.models.manifest import AddonManifest, CatalogDescriptor
 
 

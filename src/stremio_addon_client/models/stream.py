@@ -58,7 +58,7 @@ class Stream:
         *,
         addon_id: str = "",
         addon_name: str = "",
-    ) -> "Stream":
+    ) -> Stream:
         """Deserialise from a raw stream dict.
 
         Args:

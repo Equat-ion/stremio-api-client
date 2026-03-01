@@ -2,8 +2,6 @@
 
 from __future__ import annotations
 
-import pytest
-
 from stremio_addon_client.models.meta import Meta, MetaPreview, Video
 
 

@@ -33,7 +33,7 @@ class CatalogDescriptor:
     extra_supported: list[str] = field(default_factory=list)
 
     @classmethod
-    def from_dict(cls, d: dict[str, Any]) -> "CatalogDescriptor":
+    def from_dict(cls, d: dict[str, Any]) -> CatalogDescriptor:
         """Deserialise from a raw catalog dict."""
         extra = d.get("extra", []) or []
         required = d.get("extraRequired", []) or [
@@ -101,7 +101,7 @@ class AddonManifest:
     # Constructors
     # ------------------------------------------------------------------
     @classmethod
-    def from_dict(cls, d: dict[str, Any], *, manifest_url: str = "") -> "AddonManifest":
+    def from_dict(cls, d: dict[str, Any], *, manifest_url: str = "") -> AddonManifest:
         """Create an :class:`AddonManifest` from a raw manifest dict.
 
         Args:
@@ -162,13 +162,10 @@ class AddonManifest:
             return False
         if type_ and type_ not in self.types:
             return False
-        if id_prefix and self.id_prefixes:
-            if not any(
-                id_prefix.startswith(p) or p.startswith(id_prefix)
-                for p in self.id_prefixes
-            ):
-                return False
-        return True
+        return not id_prefix or not self.id_prefixes or any(
+            id_prefix.startswith(p) or p.startswith(id_prefix)
+            for p in self.id_prefixes
+        )
 
     def to_dict(self) -> dict[str, Any]:
         """Serialise back to a manifest-compatible dict.

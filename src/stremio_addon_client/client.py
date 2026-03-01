@@ -140,7 +140,7 @@ class AddonClient:
     # ------------------------------------------------------------------
     # Context-manager support (async)
     # ------------------------------------------------------------------
-    async def __aenter__(self) -> "AddonClient":
+    async def __aenter__(self) -> AddonClient:
         self._async_client = httpx.AsyncClient(
             headers=_DEFAULT_HEADERS, timeout=self._timeout
         )
@@ -155,7 +155,7 @@ class AddonClient:
         """Close the underlying synchronous HTTP client."""
         self._sync_client.close()
 
-    def __enter__(self) -> "AddonClient":
+    def __enter__(self) -> AddonClient:
         return self
 
     def __exit__(self, *_: object) -> None:

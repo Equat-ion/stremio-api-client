@@ -157,9 +157,8 @@ class TestAddonClientSync:
 
     def test_http_error_raises(self, httpx_mock: HTTPXMock) -> None:
         httpx_mock.add_response(url=MANIFEST_URL, status_code=404)
-        with AddonClient(MANIFEST_URL) as client:
-            with pytest.raises(httpx.HTTPStatusError):
-                client.fetch_manifest()
+        with AddonClient(MANIFEST_URL) as client, pytest.raises(httpx.HTTPStatusError):
+            client.fetch_manifest()
 
     def test_invalidate_cache_prefix(self, httpx_mock: HTTPXMock, catalog_data: dict) -> None:
         url = f"{BASE}/catalog/movie/top.json"

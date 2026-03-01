@@ -45,7 +45,7 @@ class Video:
     trailer_url: str = ""
 
     @classmethod
-    def from_dict(cls, d: dict[str, Any]) -> "Video":
+    def from_dict(cls, d: dict[str, Any]) -> Video:
         """Deserialise from a raw video dict.
 
         Args:
@@ -128,7 +128,7 @@ class MetaPreview:
     addon_id: str = ""
 
     @classmethod
-    def from_dict(cls, d: dict[str, Any], *, addon_id: str = "") -> "MetaPreview":
+    def from_dict(cls, d: dict[str, Any], *, addon_id: str = "") -> MetaPreview:
         """Deserialise from a raw catalog meta-preview dict.
 
         Args:
@@ -213,7 +213,7 @@ class Meta(MetaPreview):
     source_addon_id: str = ""
 
     @classmethod
-    def from_dict(cls, d: dict[str, Any], *, addon_id: str = "") -> "Meta":  # type: ignore[override]
+    def from_dict(cls, d: dict[str, Any], *, addon_id: str = "") -> Meta:  # type: ignore[override]
         """Deserialise from a raw meta detail dict.
 
         Args:

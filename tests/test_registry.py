@@ -4,14 +4,12 @@ from __future__ import annotations
 
 import json
 import sqlite3
-import tempfile
 from pathlib import Path
 
 import pytest
 
 from stremio_addon_client import AddonRegistry
 from stremio_addon_client.models.manifest import AddonManifest
-
 
 # ── helpers ─────────────────────────────────────────────────────────────────
 
@@ -133,7 +131,10 @@ class TestAddonRegistry:
     ) -> None:
         httpx_mock.add_response(
             url=MANIFEST_URL,
-            content=b'{"name": "No ID", "version": "1.0.0", "resources": [], "types": [], "catalogs": []}',
+            content=(
+                b'{"name": "No ID", "version": "1.0.0",'
+                b' "resources": [], "types": [], "catalogs": []}'
+            ),
             headers={"Content-Type": "application/json"},
         )
         result = registry.install(MANIFEST_URL)
