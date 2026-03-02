@@ -136,7 +136,7 @@ class AddonRegistry:
             try:
                 manifest = client.fetch_manifest()
             except Exception as exc:
-                log.error(
+                log.warning(
                     "[AddonRegistry] failed to fetch manifest from %s: %s",
                     manifest_url,
                     exc,

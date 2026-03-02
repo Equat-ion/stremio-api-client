@@ -134,7 +134,9 @@ class AddonClient:
         }
         self._cache: dict[str, _CacheEntry] = {}
         self._lock = threading.Lock()
-        self._sync_client = httpx.Client(headers=_DEFAULT_HEADERS, timeout=timeout)
+        self._sync_client = httpx.Client(
+            headers=_DEFAULT_HEADERS, timeout=timeout, follow_redirects=True
+        )
         self._async_client: httpx.AsyncClient | None = None
 
     # ------------------------------------------------------------------
@@ -142,7 +144,7 @@ class AddonClient:
     # ------------------------------------------------------------------
     async def __aenter__(self) -> AddonClient:
         self._async_client = httpx.AsyncClient(
-            headers=_DEFAULT_HEADERS, timeout=self._timeout
+            headers=_DEFAULT_HEADERS, timeout=self._timeout, follow_redirects=True
         )
         return self
 
